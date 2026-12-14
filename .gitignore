@@ -1,0 +1,6 @@
+# Printer-specific projects and slicer output
+/duo-P2S-PLA.3mf
+/result.json
+*.gcode
+*.gcode.3mf
+__pycache__/
